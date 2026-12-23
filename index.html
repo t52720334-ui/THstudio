@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="TH Studio؛ طراحی حرفه‌ای وب‌سایت‌های شرکتی، فروشگاهی، کافه و رستوران و سایت‌های اختصاصی.">
+<title>TH Studio | Your Vision, Our Creation</title>
+<meta name="claude:search" content="Persian right-to-left landing page for TH Studio, a web design studio. Visitors read about its services, sample projects and work process, and can message the studio on Telegram or Eitaa. Dark black and silver design.">
+<style>
+:root{--bg:#090909;--panel:#121212;--white:#f5f5f5;--line:#292929;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
+body{font-family:Tahoma,'Segoe UI',sans-serif;background:var(--bg);color:var(--white);line-height:1.9}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:11;background:var(--bg)}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,calc(100% - 36px));margin:auto}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.nav-wrap{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(9,9,9,.94);backdrop-filter:blur(15px)}
+.brand{font-weight:800;letter-spacing:2px;font-size:18px}
+.brand span{display:block;color:#888;font-size:9px;letter-spacing:3px}
+.nav-links{display:flex;gap:24px;font-size:13px;color:#bbb}
+.nav-links a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border:1px solid #777;font-size:13px;transition:.3s}
+.btn:hover{background:white;color:black}
+.btn.primary{background:#eee;color:#090909;border-color:#eee}
+.hero{min-height:620px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(circle at 15% 30%,#252525 0,transparent 35%)}
+.hero-content{padding:100px 0;max-width:750px}
+.eyebrow{color:#999;font-size:12px;letter-spacing:3px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.35;margin:25px 0}
+h1 span{color:#aaa}
+.hero p{color:#aaa;max-width:600px;font-size:15px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+section{padding:90px 0;border-bottom:1px solid var(--line)}
+.section-title{margin-bottom:40px}
+.section-title small{color:#888;letter-spacing:3px}
+h2{font-size:35px;margin-top:8px}
+.section-desc{color:#999;font-size:13px;margin-top:12px;max-width:550px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-text p{color:#aaa;margin-top:18px;font-size:14px}
+.about-card{background:linear-gradient(140deg,#222,#0b0b0b);border:1px solid #444;padding:35px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
+.about-card strong{font-size:65px;font-weight:300;color:#ddd}
+.about-card p{color:#999;font-size:12px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.service{background:var(--panel);border:1px solid var(--line);padding:26px;min-height:190px;transition:.3s}
+.service:hover{border-color:#888;transform:translateY(-4px)}
+.service small{color:#777;letter-spacing:2px}
+.service h3{margin:20px 0 8px;font-size:18px}
+.service p{color:#999;font-size:12px}
+.pricing{margin-top:22px;padding:18px;background:#151515;border-right:2px solid #aaa;color:#aaa;font-size:13px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.project{background:#111;border:1px solid #333}
+.project-image{height:220px;background:linear-gradient(135deg,#333,#090909);display:grid;place-items:center}
+.project-image span{font-size:clamp(30px,8vw,48px);color:#bbb;letter-spacing:5px}
+.project-info{padding:22px}
+.project-info p{color:#999;font-size:12px;margin-top:8px}
+.tag{display:inline-block;color:#aaa;border:1px solid #444;padding:3px 10px;margin-top:13px;font-size:10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-top:1px solid #777;padding-top:18px}
+.step small{color:#777}
+.step h3{margin:10px 0;font-size:16px}
+.step p{color:#999;font-size:12px}
+.contact-box{border:1px solid #444;background:linear-gradient(120deg,#1b1b1b,#0b0b0b);padding:45px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.contact-box p{color:#999;font-size:13px;max-width:550px;margin-top:12px}
+.contact-buttons{display:flex;flex-direction:column;gap:12px;min-width:190px}
+footer{padding:30px 0;color:#777;font-size:11px;text-align:center}
+footer strong{color:#ddd;letter-spacing:3px}
+@media(max-width:800px){.nav-links{display:none}.about-grid{grid-template-columns:1fr}.services,.steps{grid-template-columns:repeat(2,1fr)}.hero{min-height:520px}}
+@media(max-width:550px){.services,.projects{grid-template-columns:1fr}.contact-box{flex-direction:column;align-items:stretch;padding:25px}.contact-buttons{flex-direction:row;flex-wrap:wrap}.contact-buttons .btn{flex:1}h1{font-size:43px}h2{font-size:29px}}
+
+/* depth */
+:root{--edge:#050505;--face:linear-gradient(150deg,#262628,#121213 55%,#0d0d0e);--lift:inset 0 1px 0 rgba(255,255,255,.13),0 7px 0 var(--edge),0 22px 40px rgba(0,0,0,.65)}
+section,.hero{overflow:hidden}
+.btn{border:0;border-radius:999px;background:linear-gradient(180deg,#333,#1b1b1c);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 5px 0 #000,0 12px 22px rgba(0,0,0,.6);transition:transform .15s,box-shadow .15s}
+.btn.primary,.btn:hover{background:linear-gradient(180deg,#fff,#bfc1c5);color:#090909}
+.btn.primary{box-shadow:inset 0 1px 0 #fff,0 5px 0 #6d6f74,0 14px 26px rgba(200,205,215,.18)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #000}
+.btn:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.service,.project,.about-card,.step,.contact-box,.pricing{background:var(--face);border:1px solid #37373a;border-radius:24px;box-shadow:var(--lift)}
+.service,.project,.about-card,.step{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .2s,border-color .2s}
+.service:hover,.project:hover,.step:hover{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px);border-color:#a9abb0}
+.step{padding:22px}
+.project{overflow:hidden}
+.project-image{margin:12px;border-radius:16px;background:radial-gradient(circle at 30% 20%,#55575c,#141415 65%);box-shadow:inset 0 3px 18px rgba(0,0,0,.7)}
+.project-image span,h1 span{background:linear-gradient(180deg,#fff 15%,#777b83);-webkit-background-clip:text;background-clip:text;color:transparent}
+.project-image span{filter:drop-shadow(0 6px 4px #000)}
+.tag{border-radius:999px}
+.pricing{border-right:4px solid #cfd1d6;margin-top:30px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:30px}
+.scene{perspective:900px;height:380px;display:grid;place-items:center}
+.stack{position:relative;width:250px;height:290px;transform-style:preserve-3d;transform:rotateX(14deg) rotateY(28deg);animation:sway 9s ease-in-out infinite alternate}
+.layer{position:absolute;inset:0;border-radius:30px;border:1px solid rgba(255,255,255,.2)}
+.l1{background:#111;transform:translateZ(-60px) translate(-34px,28px);box-shadow:0 30px 60px #000}
+.l2{background:linear-gradient(150deg,#3b3d42,#151517);padding:22px;display:flex;gap:8px;align-items:flex-start;direction:ltr}
+.l2 i{width:11px;height:11px;border-radius:50%;background:#aaa}
+.l3{transform:translateZ(65px) translate(24px,-18px) scale(.82);background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.04));backdrop-filter:blur(6px);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 30px 50px rgba(0,0,0,.6)}
+.l3 b{font-size:70px;line-height:1.2}
+.l3 span{letter-spacing:8px;font-size:12px}
+.orb{position:absolute;width:86px;height:86px;border-radius:50%;left:-55px;top:-35px;transform:translateZ(110px);background:radial-gradient(circle at 32% 28%,#fff,#8d9097 35%,#18191b 75%);box-shadow:0 22px 30px rgba(0,0,0,.6)}
+@keyframes sway{to{transform:rotateX(-6deg) rotateY(-22deg) translateY(-14px)}}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:0}.hero-content{padding:70px 0 20px}.scene{height:360px;margin-bottom:30px}nav{height:auto;flex-wrap:wrap;padding:12px 0}.nav-links{display:flex;order:3;width:100%;justify-content:space-between;gap:8px;margin-top:12px}.nav-links a{flex:1;text-align:center;padding:4px;border-radius:999px;background:#1c1c1e;box-shadow:inset 0 1px 0 #444,0 3px 0 #000;font-size:11px}html{scroll-padding-top:calc(130px + env(safe-area-inset-top,0px))}}
+@media(prefers-reduced-motion:reduce){.stack{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="nav-wrap">
+<nav class="container">
+  <a href="#home" class="brand">TH STUDIO<span>YOUR VISION, OUR CREATION</span></a>
+  <div class="nav-links">
+    <a href="#about">درباره ما</a>
+    <a href="#services">خدمات</a>
+    <a href="#projects">نمونه‌کارها</a>
+    <a href="#contact">ارتباط</a>
+  </div>
+  <a href="#contact" class="btn">شروع همکاری</a>
+</nav>
+</div>
+
+<header class="hero" id="home">
+<div class="container hero-grid">
+  <div class="hero-content">
+    <div class="eyebrow">DIGITAL DESIGN STUDIO</div>
+    <h1>ایده‌ات را<br><span>به تجربه‌ای دیجیتال</span><br>تبدیل می‌کنیم.</h1>
+    <p>در TH Studio برای کسب‌وکارها و افراد، وب‌سایت‌هایی حرفه‌ای، کاربردی و متناسب با هویت برند طراحی می‌کنیم.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn primary">درخواست طراحی سایت ↗</a>
+      <a href="#projects" class="btn">مشاهده نمونه‌کارها</a>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <div class="stack">
+      <div class="layer l1"></div>
+      <div class="layer l2"><i></i><i></i><i></i></div>
+      <div class="layer l3" dir="ltr"><b>TH.</b><span>STUDIO</span></div>
+      <div class="orb"></div>
+    </div>
+  </div>
+</div>
+</header>
+
+<section id="about">
+<div class="container about-grid">
+  <div class="about-text">
+    <div class="section-title"><small>01 / ABOUT US</small><h2>درباره TH Studio</h2></div>
+    <p>ما باور داریم یک وب‌سایت موفق باید در کنار ظاهر حرفه‌ای، سریع، قابل استفاده و متناسب با هدف کسب‌وکار باشد.</p>
+    <p>هر پروژه با شناخت نیاز شما شروع می‌شود و پس از مشخص شدن امکانات، ساختار و هزینه، وارد مرحله طراحی و اجرا خواهد شد.</p>
+  </div>
+  <div class="about-card">
+    <strong>TH.</strong>
+    <p>YOUR VISION, OUR CREATION<br><br>وب‌سایتی که با هدف شما ساخته می‌شود.</p>
+  </div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+  <div class="section-title">
+    <small>02 / OUR SERVICES</small>
+    <h2>خدمات ما</h2>
+    <p class="section-desc">از معرفی ساده یک برند تا پروژه‌های اختصاصی وب.</p>
+  </div>
+  <div class="services">
+    <article class="service"><small>01 / BUSINESS</small><h3>سایت شرکتی و فروشگاهی</h3><p>معرفی کسب‌وکار، خدمات و محصولات با ساختاری حرفه‌ای و منظم.</p></article>
+    <article class="service"><small>02 / CAFE</small><h3>کافه و رستوران</h3><p>منوی دیجیتال، گالری تصاویر، معرفی مجموعه و اطلاعات تماس.</p></article>
+    <article class="service"><small>03 / PERSONAL</small><h3>سایت شخصی و نمونه‌کار</h3><p>نمایش مهارت‌ها، سوابق، پروژه‌ها و اطلاعات ارتباطی.</p></article>
+    <article class="service"><small>04 / LANDING PAGE</small><h3>لندینگ پیج</h3><p>صفحه‌ای هدفمند برای معرفی محصول یا جذب مشتری.</p></article>
+    <article class="service"><small>05 / CUSTOM</small><h3>سایت‌های اختصاصی</h3><p>طراحی راهکارهای متناسب با ایده و نیاز ویژه شما.</p></article>
+  </div>
+  <div class="pricing">قیمت‌گذاری: برای هر پروژه یک قیمت پایه مشخص می‌شود؛ هزینه نهایی پس از بررسی امکانات و جزئیات با مشتری توافق خواهد شد.</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+  <div class="section-title">
+    <small>03 / PORTFOLIO</small>
+    <h2>نمونه‌کارها</h2>
+    <p class="section-desc">نمونه‌هایی از سبک طراحی و توانایی‌های اجرایی TH Studio.</p>
+  </div>
+  <div class="projects">
+    <article class="project">
+      <div class="project-image"><span>NOIR</span></div>
+      <div class="project-info"><h3>NOIR Café</h3><p>وب‌سایت مفهومی کافه با معرفی مجموعه، منو و گالری تصاویر.</p><span class="tag">پروژه نمایشی</span><br><button type="button" class="btn primary" id="openCafe" style="margin-top:18px;font-family:inherit;cursor:pointer">مشاهده سایت کافه</button></div>
+    </article>
+    <article class="project">
+      <div class="project-image"><span>PORTFOLIO</span></div>
+      <div class="project-info"><h3>Personal Portfolio</h3><p>طرح مفهومی سایت شخصی برای معرفی مهارت‌ها و نمونه‌کارها.</p><span class="tag">طرح مفهومی</span></div>
+    </article>
+  </div>
+</div>
+</section>
+
+<section id="process">
+<div class="container">
+  <div class="section-title"><small>04 / HOW WE WORK</small><h2>مراحل همکاری</h2></div>
+  <div class="steps">
+    <div class="step"><small>STEP 01</small><h3>ثبت درخواست</h3><p>نوع سایت و امکانات موردنیاز را ارسال می‌کنید.</p></div>
+    <div class="step"><small>STEP 02</small><h3>بررسی و توافق</h3><p>جزئیات پروژه و هزینه مشخص می‌شود.</p></div>
+    <div class="step"><small>STEP 03</small><h3>طراحی و اجرا</h3><p>سایت طراحی شده و برای بررسی ارائه می‌شود.</p></div>
+    <div class="step"><small>STEP 04</small><h3>تحویل و انتشار</h3><p>سایت نهایی روی اینترنت منتشر می‌شود.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+  <div class="contact-box">
+    <div>
+      <div class="section-title"><small>05 / CONTACT</small><h2>پروژه بعدی شما،<br>از یک پیام شروع می‌شود.</h2></div>
+      <p>برای دریافت مشاوره و برآورد اولیه، توضیح کوتاهی از پروژه خود را برای ما ارسال کنید.</p>
+    </div>
+    <div class="contact-buttons">
+      <a class="btn primary" href="https://t.me/THStudio1" target="_blank" rel="noopener">پیام در تلگرام ↗</a>
+      <a class="btn" href="https://eitaa.com/THStudio1" target="_blank" rel="noopener">پیام در ایتا ↗</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+  <strong>TH STUDIO</strong>
+  <p>YOUR VISION, OUR CREATION</p>
+  <p>© 2026 TH Studio — All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+  document.querySelectorAll('.service,.project,.about-card,.step').forEach(function(el){
+    el.addEventListener('pointermove',function(e){
+      var r=el.getBoundingClientRect();
+      el.style.setProperty('--rx',((.5-(e.clientY-r.top)/r.height)*10)+'deg');
+      el.style.setProperty('--ry',(((e.clientX-r.left)/r.width-.5)*10)+'deg');
+    });
+    el.addEventListener('pointerleave',function(){el.style.removeProperty('--rx');el.style.removeProperty('--ry')});
+  });
+}
+</script>
+<dialog id="cafe" aria-label="NOIR Café" style="width:100%;height:100%;max-width:100%;max-height:100%;border:0;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);background:#090909">
+<div style="display:flex;flex-direction:column;height:100%">
+<div style="padding:8px 14px 14px"><button type="button" class="btn" id="closeCafe" style="color:inherit;font-family:inherit;cursor:pointer">بازگشت به TH Studio</button></div>
+<iframe id="cafeFrame" title="NOIR Café" style="flex:1;width:100%;border:0"></iframe>
+</div></dialog>
+<style>#closeCafe{color:#fff!important}#closeCafe:hover{color:#090909!important}</style>
+<script type="text/plain" id="cafeData">PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImZhIiBkaXI9InJ0bCI+CjxoZWFkPjxzY3JpcHQ+CmRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxmdW5jdGlvbihlKXt2YXIgYT1lLnRhcmdldC5jbG9zZXN0KCdhW2hyZWZePSIjIl0nKTtpZighYSlyZXR1cm47ZS5wcmV2ZW50RGVmYXVsdCgpO3ZhciB0PWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGEuZ2V0QXR0cmlidXRlKCdocmVmJykuc2xpY2UoMSkpO2lmKHQpdC5zY3JvbGxJbnRvVmlldyh7YmVoYXZpb3I6J3Ntb290aCd9KX0pOwpkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdlcnJvcicsZnVuY3Rpb24oZSl7dmFyIGk9ZS50YXJnZXQ7aWYoaS50YWdOYW1lPT09J0lNRycmJiFpLmRhdGFzZXQuZil7aS5kYXRhc2V0LmY9MTtpLnNyYz0iZGF0YTppbWFnZS9zdmcreG1sLCIrZW5jb2RlVVJJQ29tcG9uZW50KCc8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjkwMCIgaGVpZ2h0PSI5MDAiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNmI1NjM4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTcxZTFhIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNnKSIvPjwvc3ZnPicpfX0sdHJ1ZSk7Cjwvc2NyaXB0PgogIDxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KICA8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEiPgogIDxtZXRhIG5hbWU9InRoZW1lLWNvbG9yIiBjb250ZW50PSIjMTAxNDEyIj4KICA8dGl0bGU+2qnYp9mB2Ycg2YbZj9mI2KfYsSB8INi32LnZhSDZhNit2LjZh+KAjNmH2KfbjCDYrtmI2Kg8L3RpdGxlPgogIDxtZXRhIG5hbWU9ImRlc2NyaXB0aW9uIiBjb250ZW50PSLaqdin2YHZhyDZhtmP2YjYp9ix2Jsg2YLZh9mI2Ycg2KrYrti12LXbjNiMINi12KjYrdin2YbZhyDZiCDZhNit2LjZh+KAjNmH2KfbjCDYotix2KfZhSDYr9ixINmB2LbYp9uM24wg2q/YsdmFINmIINmF2K/YsdmGLiI+CiAgPHN0eWxlPgogICAgCiAgICA6cm9vdHstLWJnOiMxMDE0MTI7LS1wYW5lbDojMTcxZTFhOy0tY3JlYW06I2YyZWVlNTstLW11dGVkOiNiOGJlYjc7LS1nb2xkOiNjN2E4Nzk7LS1saW5lOnJnYmEoMjQyLDIzOCwyMjksLjEzKX0KICAgICp7Ym94LXNpemluZzpib3JkZXItYm94fWh0bWx7c2Nyb2xsLWJlaGF2aW9yOnNtb290aH1ib2R5e21hcmdpbjowO2JhY2tncm91bmQ6dmFyKC0tYmcpO2NvbG9yOnZhcigtLWNyZWFtKTtmb250LWZhbWlseTpUYWhvbWEsJ1NlZ29lIFVJJyxzYW5zLXNlcmlmO2xpbmUtaGVpZ2h0OjEuOH0KICAgIGF7Y29sb3I6aW5oZXJpdDt0ZXh0LWRlY29yYXRpb246bm9uZX0ud3JhcHt3aWR0aDptaW4oMTEyMHB4LGNhbGMoMTAwJSAtIDQwcHgpKTttYXJnaW46YXV0b30KICAgIGhlYWRlcntwb3NpdGlvbjpzdGlja3k7dG9wOjA7ei1pbmRleDoxMDtiYWNrZ3JvdW5kOnJnYmEoMTYsMjAsMTgsLjg4KTtiYWNrZHJvcC1maWx0ZXI6Ymx1cigxNHB4KTtib3JkZXItYm90dG9tOjFweCBzb2xpZCB2YXIoLS1saW5lKX0KICAgIC5uYXZ7aGVpZ2h0Ojc2cHg7ZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtqdXN0aWZ5LWNvbnRlbnQ6c3BhY2UtYmV0d2VlbjtnYXA6MjRweH0uYnJhbmR7Zm9udC1zaXplOjEuMzVyZW07Zm9udC13ZWlnaHQ6ODAwO2xldHRlci1zcGFjaW5nOi4wNGVtfS5icmFuZCBzcGFue2NvbG9yOnZhcigtLWdvbGQpfQogICAgLmxpbmtze2Rpc3BsYXk6ZmxleDtnYXA6MjZweDtjb2xvcjp2YXIoLS1tdXRlZCk7Zm9udC1zaXplOi45MnJlbX0ubGlua3MgYTpob3Zlcntjb2xvcjp2YXIoLS1nb2xkKX0KICAgIC5idG57ZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7anVzdGlmeS1jb250ZW50OmNlbnRlcjtwYWRkaW5nOjExcHggMjBweDtib3JkZXItcmFkaXVzOjVweDtiYWNrZ3JvdW5kOnZhcigtLWdvbGQpO2NvbG9yOiMxNzE3MTM7Zm9udC13ZWlnaHQ6NzAwO3RyYW5zaXRpb246LjJzO2JvcmRlcjoxcHggc29saWQgdmFyKC0tZ29sZCl9CiAgICAuYnRuOmhvdmVye3RyYW5zZm9ybTp0cmFuc2xhdGVZKC0ycHgpO2ZpbHRlcjpicmlnaHRuZXNzKDEuMDYpfS5idG4uZ2hvc3R7YmFja2dyb3VuZDp0cmFuc3BhcmVudDtjb2xvcjp2YXIoLS1jcmVhbSk7Ym9yZGVyLWNvbG9yOnZhcigtLWxpbmUpfQogICAgLmhlcm97bWluLWhlaWdodDo2NDBweDtkaXNwbGF5OmdyaWQ7Z3JpZC10ZW1wbGF0ZS1jb2x1bW5zOjEuMDVmciAuOTVmcjthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjU1cHg7cGFkZGluZzo3NXB4IDB9CiAgICAuZXllYnJvd3tjb2xvcjp2YXIoLS1nb2xkKTtmb250LXNpemU6Ljg4cmVtO2xldHRlci1zcGFjaW5nOi4xMmVtO2ZvbnQtd2VpZ2h0OjYwMH0uaGVybyBoMXtmb250LXNpemU6Y2xhbXAoMi43cmVtLDZ2dyw1LjJyZW0pO2xpbmUtaGVpZ2h0OjEuMjU7bWFyZ2luOjE2cHggMCAyMHB4O2ZvbnQtd2VpZ2h0OjgwMH0KICAgIC5oZXJvIGgxIGVte2ZvbnQtc3R5bGU6bm9ybWFsO2NvbG9yOnZhcigtLWdvbGQpfS5oZXJvIHB7bWF4LXdpZHRoOjUyMHB4O2NvbG9yOnZhcigtLW11dGVkKTtmb250LXNpemU6MS4wNXJlbTttYXJnaW46MCAwIDMwcHh9CiAgICAuYWN0aW9uc3tkaXNwbGF5OmZsZXg7Z2FwOjEycHg7ZmxleC13cmFwOndyYXB9Lmhlcm8tcGhvdG97aGVpZ2h0OjUwMHB4O2JvcmRlci1yYWRpdXM6MTgwcHggMTgwcHggOHB4IDhweDtvdmVyZmxvdzpoaWRkZW47cG9zaXRpb246cmVsYXRpdmU7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKX0KICAgIC5oZXJvLXBob3RvIGltZ3t3aWR0aDoxMDAlO2hlaWdodDoxMDAlO29iamVjdC1maXQ6Y292ZXI7ZmlsdGVyOmJyaWdodG5lc3MoLjc4KX0ucGhvdG8tdGFne3Bvc2l0aW9uOmFic29sdXRlO2JvdHRvbToyMnB4O3JpZ2h0OjIycHg7YmFja2dyb3VuZDpyZ2JhKDE2LDIwLDE4LC44NCk7cGFkZGluZzoxMnB4IDE3cHg7Ym9yZGVyLXJpZ2h0OjNweCBzb2xpZCB2YXIoLS1nb2xkKTtmb250LXNpemU6LjlyZW19CiAgICBzZWN0aW9ue3BhZGRpbmc6ODhweCAwfS5zZWN0aW9uLWhlYWR7ZGlzcGxheTpmbGV4O2FsaWduLWl0ZW1zOmVuZDtqdXN0aWZ5LWNvbnRlbnQ6c3BhY2UtYmV0d2VlbjtnYXA6MjBweDttYXJnaW4tYm90dG9tOjM0cHh9LnNlY3Rpb24taGVhZCBoMntmb250LXNpemU6Mi4xcmVtO21hcmdpbjo2cHggMCAwfS5zZWN0aW9uLWhlYWQgcHtjb2xvcjp2YXIoLS1tdXRlZCk7bWF4LXdpZHRoOjQyMHB4O21hcmdpbjowfQogICAgLmZlYXR1cmVze2Rpc3BsYXk6Z3JpZDtncmlkLXRlbXBsYXRlLWNvbHVtbnM6cmVwZWF0KDMsMWZyKTtnYXA6MTZweH0uZmVhdHVyZXtiYWNrZ3JvdW5kOnZhcigtLXBhbmVsKTtwYWRkaW5nOjI4cHg7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTttaW4taGVpZ2h0OjE4MHB4fS5mZWF0dXJlIC5udW17Y29sb3I6dmFyKC0tZ29sZCk7Zm9udC1zaXplOi44cmVtfS5mZWF0dXJlIGgze21hcmdpbjoxMnB4IDAgNXB4fS5mZWF0dXJlIHB7Y29sb3I6dmFyKC0tbXV0ZWQpO21hcmdpbjowO2ZvbnQtc2l6ZTouOTNyZW19CiAgICAubWVudXtiYWNrZ3JvdW5kOiNlOWUyZDU7Y29sb3I6IzE3MWExN30ubWVudSAuZXllYnJvd3tjb2xvcjojODA2MzQyfS5tZW51IC5zZWN0aW9uLWhlYWQgcHtjb2xvcjojNjI2NjVmfS5tZW51LWdyaWR7ZGlzcGxheTpncmlkO2dyaWQtdGVtcGxhdGUtY29sdW1uczpyZXBlYXQoMiwxZnIpO2dhcDowIDQwcHh9CiAgICAubWVudS1pdGVte2Rpc3BsYXk6ZmxleDtqdXN0aWZ5LWNvbnRlbnQ6c3BhY2UtYmV0d2VlbjtnYXA6MjBweDtwYWRkaW5nOjIwcHggMDtib3JkZXItYm90dG9tOjFweCBzb2xpZCByZ2JhKDIzLDI2LDIzLC4xNyl9Lm1lbnUtaXRlbSBoM3tmb250LXNpemU6MXJlbTttYXJnaW46MH0ubWVudS1pdGVtIHB7Zm9udC1zaXplOi44NXJlbTtjb2xvcjojNjI2NjVmO21hcmdpbjo0cHggMCAwfS5wcmljZXt3aGl0ZS1zcGFjZTpub3dyYXA7Y29sb3I6IzgwNjM0Mjtmb250LXdlaWdodDo3MDB9CiAgICAuZ2FsbGVyeXtkaXNwbGF5OmdyaWQ7Z3JpZC10ZW1wbGF0ZS1jb2x1bW5zOjEuMmZyIC44ZnIgLjhmcjtnYXA6MTRweDtoZWlnaHQ6MzAwcHh9LmdhbGxlcnkgaW1ne3dpZHRoOjEwMCU7aGVpZ2h0OjEwMCU7b2JqZWN0LWZpdDpjb3Zlcjtib3JkZXItcmFkaXVzOjVweDtmaWx0ZXI6YnJpZ2h0bmVzcyguODIpfQogICAgLnZpc2l0e2JhY2tncm91bmQ6dmFyKC0tcGFuZWwpO2JvcmRlcjoxcHggc29saWQgdmFyKC0tbGluZSk7cGFkZGluZzo0MnB4O2Rpc3BsYXk6Z3JpZDtncmlkLXRlbXBsYXRlLWNvbHVtbnM6MWZyIDFmcjtnYXA6MzBweDthbGlnbi1pdGVtczpjZW50ZXJ9LnZpc2l0IGgye2ZvbnQtc2l6ZToycmVtO21hcmdpbjo4cHggMH0udmlzaXQgcHtjb2xvcjp2YXIoLS1tdXRlZCl9LmRldGFpbHN7ZGlzcGxheTpncmlkO2dhcDoxMnB4fS5kZXRhaWx7cGFkZGluZzoxMnB4IDA7Ym9yZGVyLWJvdHRvbToxcHggc29saWQgdmFyKC0tbGluZSk7ZGlzcGxheTpmbGV4O2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuO2dhcDoxNXB4fS5kZXRhaWwgc3BhbjpmaXJzdC1jaGlsZHtjb2xvcjp2YXIoLS1tdXRlZCl9CiAgICBmb290ZXJ7cGFkZGluZzozMHB4IDA7Ym9yZGVyLXRvcDoxcHggc29saWQgdmFyKC0tbGluZSk7Y29sb3I6dmFyKC0tbXV0ZWQpO2ZvbnQtc2l6ZTouODVyZW19LmZvb3R7ZGlzcGxheTpmbGV4O2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuO2dhcDoyMHB4O2ZsZXgtd3JhcDp3cmFwfQogICAgQG1lZGlhKG1heC13aWR0aDo4MDBweCl7Lmxpbmtze2Rpc3BsYXk6bm9uZX0uaGVyb3tncmlkLXRlbXBsYXRlLWNvbHVtbnM6MWZyO2dhcDozNXB4O3BhZGRpbmc6NTVweCAwfS5oZXJvLXBob3Rve2hlaWdodDozOTBweDttYXgtd2lkdGg6NTIwcHg7d2lkdGg6MTAwJTttYXJnaW46YXV0b30uZmVhdHVyZXN7Z3JpZC10ZW1wbGF0ZS1jb2x1bW5zOjFmcn0ubWVudS1ncmlke2dyaWQtdGVtcGxhdGUtY29sdW1uczoxZnJ9LmdhbGxlcnl7aGVpZ2h0OmF1dG87Z3JpZC10ZW1wbGF0ZS1jb2x1bW5zOjFmciAxZnJ9LmdhbGxlcnkgaW1ne2hlaWdodDoxOTBweH0uZ2FsbGVyeSBpbWc6Zmlyc3QtY2hpbGR7Z3JpZC1jb2x1bW46c3BhbiAyfS52aXNpdHtncmlkLXRlbXBsYXRlLWNvbHVtbnM6MWZyO3BhZGRpbmc6MjZweH0uc2VjdGlvbi1oZWFke2Rpc3BsYXk6YmxvY2t9LnNlY3Rpb24taGVhZCBwe21hcmdpbi10b3A6MTJweH19CiAgICBAbWVkaWEobWF4LXdpZHRoOjQyMHB4KXsud3JhcHt3aWR0aDptaW4oMTAwJSAtIDI4cHgsMTEyMHB4KX0ubmF2e2hlaWdodDo2NnB4fS5uYXY+LmJ0bntwYWRkaW5nOjhweCAxMnB4O2ZvbnQtc2l6ZTouODJyZW19Lmhlcm8tcGhvdG97aGVpZ2h0OjMyMHB4fS5oZXJvIGgxe2ZvbnQtc2l6ZToyLjY1cmVtfXNlY3Rpb257cGFkZGluZzo2NXB4IDB9LmdhbGxlcnl7Z2FwOjhweH0uZ2FsbGVyeSBpbWd7aGVpZ2h0OjE0NXB4fX0KICA8L3N0eWxlPgo8L2hlYWQ+Cjxib2R5Pgo8aGVhZGVyPgogIDxkaXYgY2xhc3M9IndyYXAgbmF2Ij4KICAgIDxhIGNsYXNzPSJicmFuZCIgaHJlZj0iI2hvbWUiPk5PSVI8c3Bhbj4uPC9zcGFuPjwvYT4KICAgIDxuYXYgY2xhc3M9ImxpbmtzIiBhcmlhLWxhYmVsPSLZhtin2YjYqNix24wiPgogICAgICA8YSBocmVmPSIjc3RvcnkiPtiv2LHYqNin2LHZhyDZhdinPC9hPjxhIGhyZWY9IiNtZW51Ij7ZhdmG2Yg8L2E+PGEgaHJlZj0iI2dhbGxlcnkiPtmB2LbYp9uMINqp2KfZgdmHPC9hPjxhIGhyZWY9IiN2aXNpdCI+2KrZhdin2LMg2Ygg2KLYr9ix2LM8L2E+CiAgICA8L25hdj4KICAgIDxhIGNsYXNzPSJidG4iIGhyZWY9IiN2aXNpdCI+2LHYstix2Ygg2YXbjNiyPC9hPgogIDwvZGl2Pgo8L2hlYWRlcj4KPG1haW4gaWQ9ImhvbWUiPgogIDxkaXYgY2xhc3M9IndyYXAgaGVybyI+CiAgICA8ZGl2PgogICAgICA8ZGl2IGNsYXNzPSJleWVicm93Ij5DT0ZGRUUgwrcgU0xPVyBNT01FTlRTPC9kaXY+CiAgICAgIDxoMT7YqNix2KfbjCDZhNit2LjZh+KAjNmH2KfbjNuMPGJyPtqp2YcgPGVtPtin2LHYsti0INmF2qnYqzwvZW0+INiv2KfYsdmG2K8uPC9oMT4KICAgICAgPHA+2YLZh9mI2YfigIzYp9uMINiv2YLbjNmC2Iwg2YHYttin24zbjCDYotix2KfZhSDZiCDYt9i52YXbjCDaqdmHINiv2LEg2K7Yp9i32LEg2YXbjOKAjNmF2KfZhtivLiDYr9ixINqp2KfZgdmHINmG2Y/ZiNin2LHYjCDYsdmI2LLYqiDYsdinINqp2YXbjCDYotmH2LPYqtmH4oCM2KrYsSDZiCDYrtmI2LTigIzYt9i52YXigIzYqtixINiy2YbYr9qv24wg2qnZhi48L3A+CiAgICAgIDxkaXYgY2xhc3M9ImFjdGlvbnMiPjxhIGNsYXNzPSJidG4iIGhyZWY9IiNtZW51Ij7Yr9uM2K/ZhiDZhdmG2Yg8L2E+PGEgY2xhc3M9ImJ0biBnaG9zdCIgaHJlZj0iI3N0b3J5Ij7Yr9in2LPYqtin2YYg2YbZj9mI2KfYsTwvYT48L2Rpdj4KICAgIDwvZGl2PgogICAgPGRpdiBjbGFzcz0iaGVyby1waG90byI+CiAgICAgIDxpbWcgc3JjPSJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSGRwWkhSb1BTSTVNREFpSUdobGFXZG9kRDBpTmpBd0lqNDhaR1ZtY3o0OGJHbHVaV0Z5UjNKaFpHbGxiblFnYVdROUltY2lJSGd5UFNJeElpQjVNajBpTVNJK1BITjBiM0FnYzNSdmNDMWpiMnh2Y2owaUl6WTJOVEV6WVNJdlBqeHpkRzl3SUc5bVpuTmxkRDBpTVNJZ2MzUnZjQzFqYjJ4dmNqMGlJekUzTVdVeFlTSXZQand2YkdsdVpXRnlSM0poWkdsbGJuUStQQzlrWldaelBqeHlaV04wSUhkcFpIUm9QU0l4TURBbElpQm9aV2xuYUhROUlqRXdNQ1VpSUdacGJHdzlJblZ5YkNnalp5a2lMejQ4TDNOMlp6ND0iIGFsdD0i2YHZhtis2KfZhiDZgtmH2YjZhyDYr9ixINmB2LbYp9uMINqp2KfZgdmHIj4KICAgICAgPGRpdiBjbGFzcz0icGhvdG8tdGFnIj7bjNqpINmB2YbYrNin2YYg2K7ZiNio2Iwg24zaqSDYrdin2YQg2K7ZiNioLjwvZGl2PgogICAgPC9kaXY+CiAgPC9kaXY+CgogIDxzZWN0aW9uIGlkPSJzdG9yeSI+CiAgICA8ZGl2IGNsYXNzPSJ3cmFwIj4KICAgICAgPGRpdiBjbGFzcz0ic2VjdGlvbi1oZWFkIj48ZGl2PjxkaXYgY2xhc3M9ImV5ZWJyb3ciPldIWSBOT0lSPC9kaXY+PGgyPtiz2KfYr9mH2Iwg2KjYp9qp24zZgduM2KrYjCDYqNmH4oCM24zYp9iv2YXYp9mG2K/ZhtuMPC9oMj48L2Rpdj48cD7ZhdinINio2Ycg2KzYstim24zYp9iqINin2YfZhduM2Kog2YXbjOKAjNiv2YfbjNmF2Jsg2KfYsiDYp9mG2KrYrtin2Kgg2K/Yp9mG2Ycg2YLZh9mI2Ycg2KrYpyDZhdmI2LPbjNmC24wg2Ygg2YbZiNixINmB2LbYp9uM24wg2qnZhyDYr9ixINii2YYg2YjZgtiqINmF24zigIzar9iw2LHYp9mG24zYry48L3A+PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImZlYXR1cmVzIj4KICAgICAgICA8YXJ0aWNsZSBjbGFzcz0iZmVhdHVyZSI+PGRpdiBjbGFzcz0ibnVtIj4wMSAvIFFVQUxJVFk8L2Rpdj48aDM+2YLZh9mI2Ycg2KjYp9qp24zZgduM2Ko8L2gzPjxwPtiv2KfZhtmH4oCM2YfYp9uMINiq2KfYstmHINmIINi52LXYp9ix2YfigIzar9uM2LHbjCDYr9mC24zZgiDYqNix2KfbjCDYt9i52YXbjCDZhdiq2LnYp9iv2YQg2Ygg2K/ZhNmG2LTbjNmGLjwvcD48L2FydGljbGU+CiAgICAgICAgPGFydGljbGUgY2xhc3M9ImZlYXR1cmUiPjxkaXYgY2xhc3M9Im51bSI+MDIgLyBBVE1PU1BIRVJFPC9kaXY+PGgzPtmB2LbYp9uMINii2LHYp9mFPC9oMz48cD7YrNin24zbjCDYqNix2KfbjCDZgtix2KfYsSDYr9mI2LPYqtin2YbZh9iMINmF2LfYp9mE2LnZhyDbjNinINqG2YbYryDYr9mC24zZgtmHINmB2KfYtdmE2Ycg2q/YsdmB2KrZhiDYp9iyINi02YTZiNi624wuPC9wPjwvYXJ0aWNsZT4KICAgICAgICA8YXJ0aWNsZSBjbGFzcz0iZmVhdHVyZSI+PGRpdiBjbGFzcz0ibnVtIj4wMyAvIEhPU1BJVEFMSVRZPC9kaXY+PGgzPtmF24zYstio2KfZhtuMINqv2LHZhTwvaDM+PHA+2KrYrNix2KjZh+KAjNin24wg2LPYp9iv2Ycg2Ygg2LXZhduM2YXbjNibINio2Kcg2KrZiNis2Ycg2KjZhyDYs9mE24zZgtmHINmIINit2KfZhOKAjNmI2YfZiNin24wg2YfYsSDZhdmH2YXYp9mGLjwvcD48L2FydGljbGU+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgPC9zZWN0aW9uPgoKICA8c2VjdGlvbiBjbGFzcz0ibWVudSIgaWQ9Im1lbnUiPgogICAgPGRpdiBjbGFzcz0id3JhcCI+CiAgICAgIDxkaXYgY2xhc3M9InNlY3Rpb24taGVhZCI+PGRpdj48ZGl2IGNsYXNzPSJleWVicm93Ij5PVVIgTUVOVTwvZGl2PjxoMj7ZvtuM2LTZhtmH2KfYr9mH2KfbjCDZhtmP2YjYp9ixPC9oMj48L2Rpdj48cD7ZhtmF2YjZhtmHINmF2YbZiNibINmG2KfZhSDZiCDZgtuM2YXYquKAjNmH2Kcg2KjYsdin24wg2YbZhdin24zYtCDYt9ix2KfYrduMINi02K/Zh+KAjNin2YbYryDZiCDYqNin24zYryDYqNinINin2LfZhNin2LnYp9iqINmI2KfZgti524wg2qnYp9mB2Ycg2KzYp9uM2q/YstuM2YYg2LTZiNmG2K8uPC9wPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJtZW51LWdyaWQiPgogICAgICAgIDxkaXYgY2xhc3M9Im1lbnUtaXRlbSI+PGRpdj48aDM+2KfYs9m+2LHYs9mIPC9oMz48cD7aqdmI2KrYp9mH2Iwg2LrZhNuM2Lgg2Ygg2K7ZiNi04oCM2LnYt9ixPC9wPjwvZGl2PjxkaXYgY2xhc3M9InByaWNlIj7buNu12azbsNuw27Ag2KrZiNmF2KfZhjwvZGl2PjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9Im1lbnUtaXRlbSI+PGRpdj48aDM+2YTYp9iq2Yc8L2gzPjxwPtin2LPZvtix2LPZiCDZiCDYtNuM2LEg2KjYpyDYqNin2YHYqiDZhNi324zZgTwvcD48L2Rpdj48ZGl2IGNsYXNzPSJwcmljZSI+27Hbstu12azbsNuw27Ag2KrZiNmF2KfZhjwvZGl2PjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9Im1lbnUtaXRlbSI+PGRpdj48aDM+2KLZhdix24zaqdin2YbZiDwvaDM+PHA+2LfYudmFINi02YHYp9mBINmIINmF2KrYudin2K/ZhCDZgtmH2YjZhzwvcD48L2Rpdj48ZGl2IGNsYXNzPSJwcmljZSI+27nbtdms27DbsNuwINiq2YjZhdin2YY8L2Rpdj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJtZW51LWl0ZW0iPjxkaXY+PGgzPtqp2KfZvtmI2obbjNmG2Yg8L2gzPjxwPtiq2LHaqduM2Kgg2KfYs9m+2LHYs9mIINmIINmB2YjZhSDYtNuM2LE8L3A+PC9kaXY+PGRpdiBjbGFzcz0icHJpY2UiPtux27LbsNms27DbsNuwINiq2YjZhdin2YY8L2Rpdj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJtZW51LWl0ZW0iPjxkaXY+PGgzPtqp24zaqSDYsdmI2LI8L2gzPjxwPtiq2KfYstmHINmIINmF2YbYp9iz2Kgg2qnZhtin2LEg2YLZh9mI2Yc8L3A+PC9kaXY+PGRpdiBjbGFzcz0icHJpY2UiPtux27HbsNms27DbsNuwINiq2YjZhdin2YY8L2Rpdj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJtZW51LWl0ZW0iPjxkaXY+PGgzPti12KjYrdin2YbZhyDZhtmP2YjYp9ixPC9oMz48cD7bjNqpINi02LHZiNi5INiu2YjYtOKAjNi32LnZhSDYqNix2KfbjCDYsdmI2LI8L3A+PC9kaXY+PGRpdiBjbGFzcz0icHJpY2UiPtux27jbtdms27DbsNuwINiq2YjZhdin2YY8L2Rpdj48L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L3NlY3Rpb24+CgogIDxzZWN0aW9uIGlkPSJnYWxsZXJ5Ij4KICAgIDxkaXYgY2xhc3M9IndyYXAiPgogICAgICA8ZGl2IGNsYXNzPSJzZWN0aW9uLWhlYWQiPjxkaXY+PGRpdiBjbGFzcz0iZXllYnJvdyI+VEhFIFNQQUNFPC9kaXY+PGgyPtqv2YjYtNmH4oCM2KfbjCDYqNix2KfbjCDYrtmI2K/YqjwvaDI+PC9kaXY+PHA+2YbZiNixINqv2LHZhdiMINmF2KrYsduM2KfZhCDYt9io24zYuduMINmIINis2LLYptuM2KfYqtuMINqp2Ycg2YHYttinINix2Kcg2K/ZhNmG2LTbjNmGINmF24zigIzaqdmG2YbYry48L3A+PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImdhbGxlcnkiPgogICAgICAgIDxpbWcgc3JjPSJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSGRwWkhSb1BTSTVNREFpSUdobGFXZG9kRDBpTmpBd0lqNDhaR1ZtY3o0OGJHbHVaV0Z5UjNKaFpHbGxiblFnYVdROUltY2lJSGd5UFNJeElpQjVNajBpTVNJK1BITjBiM0FnYzNSdmNDMWpiMnh2Y2owaUl6WTJOVEV6WVNJdlBqeHpkRzl3SUc5bVpuTmxkRDBpTVNJZ2MzUnZjQzFqYjJ4dmNqMGlJekUzTVdVeFlTSXZQand2YkdsdVpXRnlSM0poWkdsbGJuUStQQzlrWldaelBqeHlaV04wSUhkcFpIUm9QU0l4TURBbElpQm9aV2xuYUhROUlqRXdNQ1VpSUdacGJHdzlJblZ5YkNnalp5a2lMejQ4TDNOMlp6ND0iIGFsdD0i2YHYttin24wg2K/Yp9iu2YTbjCDaqdin2YHZhyI+CiAgICAgICAgPGltZyBzcmM9ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIZHBaSFJvUFNJNU1EQWlJR2hsYVdkb2REMGlOakF3SWo0OFpHVm1jejQ4YkdsdVpXRnlSM0poWkdsbGJuUWdhV1E5SW1jaUlIZ3lQU0l4SWlCNU1qMGlNU0krUEhOMGIzQWdjM1J2Y0MxamIyeHZjajBpSXpZMk5URXpZU0l2UGp4emRHOXdJRzltWm5ObGREMGlNU0lnYzNSdmNDMWpiMnh2Y2owaUl6RTNNV1V4WVNJdlBqd3ZiR2x1WldGeVIzSmhaR2xsYm5RK1BDOWtaV1p6UGp4eVpXTjBJSGRwWkhSb1BTSXhNREFsSWlCb1pXbG5hSFE5SWpFd01DVWlJR1pwYkd3OUluVnliQ2dqWnlraUx6NDhMM04yWno0PSIgYWx0PSLZgtmH2YjZhyDZiCDYp9io2LLYp9ixINiv2YXigIzYotmI2LHbjCI+CiAgICAgICAgPGltZyBzcmM9ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIZHBaSFJvUFNJNU1EQWlJR2hsYVdkb2REMGlOakF3SWo0OFpHVm1jejQ4YkdsdVpXRnlSM0poWkdsbGJuUWdhV1E5SW1jaUlIZ3lQU0l4SWlCNU1qMGlNU0krUEhOMGIzQWdjM1J2Y0MxamIyeHZjajBpSXpZMk5URXpZU0l2UGp4emRHOXdJRzltWm5ObGREMGlNU0lnYzNSdmNDMWpiMnh2Y2owaUl6RTNNV1V4WVNJdlBqd3ZiR2x1WldGeVIzSmhaR2xsYm5RK1BDOWtaV1p6UGp4eVpXTjBJSGRwWkhSb1BTSXhNREFsSWlCb1pXbG5hSFE5SWpFd01DVWlJR1pwYkd3OUluVnliQ2dqWnlraUx6NDhMM04yWno0PSIgYWx0PSLZhduM2LLZh9in24wg2qnYp9mB2YciPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvc2VjdGlvbj4KCiAgPHNlY3Rpb24gaWQ9InZpc2l0Ij4KICAgIDxkaXYgY2xhc3M9IndyYXAiPgogICAgICA8ZGl2IGNsYXNzPSJ2aXNpdCI+CiAgICAgICAgPGRpdj48ZGl2IGNsYXNzPSJleWVicm93Ij5DT01FIFNBWSBIRUxMTzwvZGl2PjxoMj7ZhduM2LLYqiDYsdinINiv2LEg2YbZj9mI2KfYsSDZvtuM2K/YpyDaqdmGLjwvaDI+PHA+2KjYsdin24wg2LHYstix2Ygg24zYpyDZvtix2LPbjNiv2YYg2LPYpNin2YTYjCDYqNinINmF2Kcg2KrZhdin2LMg2Kjar9uM2LEuINin2LfZhNin2LnYp9iqINiy24zYsSDZhtmF2YjZhtmHINmH2LPYqtmG2K8g2Ygg2b7bjNi0INin2LIg2KfZhtiq2LTYp9ixINio2KfbjNivINio2Kcg2KfYt9mE2KfYudin2Kog2qnYs9io4oCM2Yjaqdin2LEg2KzYp9uM2q/YstuM2YYg2LTZiNmG2K8uPC9wPjxhIGNsYXNzPSJidG4iIGhyZWY9InRlbDowMjEwMDAwMDAwMCI+2KrZhdin2LMg2KjYpyDaqdin2YHZhzwvYT48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJkZXRhaWxzIj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImRldGFpbCI+PHNwYW4+2KLYr9ix2LM8L3NwYW4+PHN0cm9uZz7Yotiv2LHYsyDaqdin2YHZhyDYtNmF2KfYjCDYtNmH2LEg2LTZhdinPC9zdHJvbmc+PC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJkZXRhaWwiPjxzcGFuPtiz2KfYudiqINqp2KfYsduMPC9zcGFuPjxzdHJvbmc+2YfYsSDYsdmI2LLYjCDbuCDYqtinINuy27M8L3N0cm9uZz48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImRldGFpbCI+PHNwYW4+2KrZhNmB2YY8L3NwYW4+PHN0cm9uZyBkaXI9Imx0ciI+MDIxLTAwMDAtMDAwMDwvc3Ryb25nPjwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0iZGV0YWlsIj48c3Bhbj7Yp9uM2YbYs9iq2Kfar9ix2KfZhTwvc3Bhbj48c3Ryb25nIGRpcj0ibHRyIj5Abm9pci5jYWZlPC9zdHJvbmc+PC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgPC9zZWN0aW9uPgo8L21haW4+Cjxmb290ZXI+PGRpdiBjbGFzcz0id3JhcCBmb290Ij48c3Bhbj7CqSAyMDI2IE5PSVIgQ2Fmw6kg4oCUINmG2YXZiNmG2YfigIzaqdin2LEg2YXZgdmH2YjZhduMINin2LPYqtmI2K/bjNmIINi32LHYp9it24wg2LPYp9uM2Ko8L3NwYW4+PHNwYW4+2LfYsdin2K3bjOKAjNi02K/ZhyDYqNinINiq2YXYsdqp2LIg2KjYsSDYqtis2LHYqNmHINmF2YjYqNin24zZhDwvc3Bhbj48L2Rpdj48L2Zvb3Rlcj4KPC9ib2R5Pgo8L2h0bWw+</script>
+<script>
+(function(){var d=document.getElementById('cafe'),f=document.getElementById('cafeFrame');
+document.getElementById('openCafe').onclick=function(){f.srcdoc=new TextDecoder().decode(Uint8Array.from(atob(document.getElementById('cafeData').textContent.trim()),function(c){return c.charCodeAt(0)}));d.showModal()};
+document.getElementById('closeCafe').onclick=function(){d.close()};})();
+</script>
+</body>
+</html>
